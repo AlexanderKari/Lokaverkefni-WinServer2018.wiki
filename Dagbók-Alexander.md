@@ -6,4 +6,4 @@ Fyrsti tíminn fór í að setja upp báða servera og láta þá joina domain.
 # 25.4.2018 <br>
 Í dag setti ég heima möppurnar, sameignar möppuna og kennara möppuna á hinn serverinn. Setti kvóta á kennara og nemenda drivin. Setti kennarar í administrator grúppuna á win8.1 tölvunum. setti upp prentara fyrir alla.
 # 27.4.2018 <br>
-Í dag setti ég Kennara grúppuna í admins á win8.1 tölvunum, Bætti við öðrum administrator notanda a serverinn.
+Í dag setti ég Kennara grúppuna í admins á win8.1 tölvunum, Bætti við öðrum administrator notanda a .21 serverinn. Setti upp chrome og Svo þarf ég að setja dhcp aftur upp á .20 servernum en geyma þar til í lokin. Ég lagaði líka Sameignar drifið og lét það virka
