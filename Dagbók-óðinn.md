@@ -9,3 +9,6 @@
 
 ## **27.4.2018**
 ### ég let gpo settings a screen saver á alla og kennarar fá start screen svo líka að notendur geta ekki downlaodað forrit frá netinu nema að fá password og login hja administrator dissableaið guest user,cmd og control panel bannað hjá nemendur osvo líka að það kemur aldrei auto restart til dæmis windows update svo setti ég líka Bginfo breyyti því smá á sama tíma
+
+## 2.05.18
+### lagaði kvótan aðeins svo setti gpo á google chrome þar aðeins að laga það 
